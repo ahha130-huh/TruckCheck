@@ -1,2 +1,5 @@
-# TruckCheck
-Check the entry of trucks into the yard by filling out a form containing the truck numbers.
+# Firebase Studio
+
+This is a NextJS starter in Firebase Studio.
+
+To get started, take a look at src/app/page.tsx.
